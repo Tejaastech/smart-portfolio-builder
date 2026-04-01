@@ -1,5 +1,41 @@
-# Vue 3 + Vite
+🚀 Smart Portfolio Builder
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+A web application that allows users to create a professional portfolio instantly without writing any code.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## 🌐 Live Demo
+https://smart-portfolio-builder.vercel.app/
+
+---
+
+## 📌 Features
+
+- ✨ Real-time live preview of portfolio  
+- 🖼 Upload profile image using Cloudinary  
+- 🧑 Add personal details (name, email, phone, LinkedIn)  
+- 🎓 Add education and experience  
+- 💼 Add and manage projects dynamically  
+- 🏷 Skills displayed as badges  
+- 🌗 Dark/Light theme toggle  
+- 💾 Download portfolio as a styled HTML file  
+
+---
+
+## 🛠 Tech Stack
+
+- **Frontend:** Vue.js  
+- **Styling:** Tailwind CSS  
+- **Build Tool:** Vite  
+- **Image Upload:** Cloudinary  
+- **Languages:** HTML, CSS, JavaScript  
+
+---
+
+## ⚙️ How It Works
+
+1. User enters details in the form  
+2. Vue.js updates the preview instantly using reactive binding  
+3. Image is uploaded via Cloudinary API  
+4. Portfolio is generated dynamically  
+5. User can download it as an HTML file  
+
+---
